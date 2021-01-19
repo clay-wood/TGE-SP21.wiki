@@ -28,14 +28,14 @@ There is no required text book, but an electronics kit will be required for some
 
 | Week | Topic | Exercise to complete for next week |
 |:-:|:-|:-|
-| 1 | **Introduction to the course**. Github, Canvas, and other resources.  Overview of remote and in-person activities and weekly homework.  Arduino blinky activity: https://www.arduino.cc/en/Tutorial/BuiltInExamples/Blink | Arduino stoplight activity. |
-| 2 | **Overview of servo hydraulic machine**. Servo command an feedback.  Servo valve. Hydraulic power and hydraulic ram.  Digital function generator and ramp voltage to impose loading rates.  Theory of a mechanical-to-electrical transducer.  Comparator circuits. Electro-mechanical Failsafe.  Open loop vs. closed loop servo control. | Voltage divider and potentiometer |
-| 3 | **Loading and displacement**. Practical activity of moving the hydraulic rams under closed loop servo control.  | Digital data format. Binary and ASCII.  |
-| 4 | **Digital data acquisition**. Analog to digital conversion. File formats.  Standard procedure for data acquisition, transfer and preparation for data reduction. Concept of LSB and data storage as bits from the A2D converter.  Engineering units. Traceable lab data and reproducible science.  Techniques for binding your notes with your lab data. Scripts for data reduction.  |  |
-| 5 | **Strain measurement**. Wheatstone bridge theory and design. Compare output for one quarter, half, and full bridge. | Build your own Wheatstone Bridge |
-| 6 | Mechanical drawing and design. Onshape for 3D design.  | 3D print |
-| 7 | **Python** |  |
-| 8 | **Github** |  |
+| 1 | **Website, Github, Canvas and other resources.  Overview of remote and in-person activities and weekly homework.  Arduino blinky activity: https://www.arduino.cc/en/Tutorial/BuiltInExamples/Blink | Arduino stoplight activity. |
+| 2 | **Measurement techniques.** Introduction into transducers and instrument calibration. Lab activity: calibration. |  |
+| 3 | **Overview of servo hydraulic machine**. Servo command an feedback.  Servo valve. Hydraulic power and hydraulic ram.  Digital function generator and ramp voltage to impose loading rates.  Theory of a mechanical-to-electrical transducer.  Comparator circuits. Electro-mechanical Failsafe.  Open loop vs. closed loop servo control. | Voltage divider and potentiometer |
+| 4 | **Loading and displacement**. Practical activity of moving the hydraulic rams under closed loop servo control. Intro to pressure intensifiers. | Digital data format. Binary and ASCII. |
+| 5 | **Digital data acquisition**. Analog to digital conversion. File formats.  Concept of LSB and data storage as bits from the A2D converter. Engineering units.  Traceable lab data and reproducible science. | Arduino Ultrasonic Sensor -Measure Distance. |
+| 6 | **Lab Data Reduction & Documentation.** Std. procedures for data acquisition, transfer and preparation for data reduction. Techniques for binding your notes with your lab data. Python scripts for data reduction. | Reduce experimental dataset. |
+| 7 | **Strain measurement**. Wheatstone bridge theory and design. Compare output for one quarter, half, and full bridge. | Build your own Wheatstone Bridge |
+| 8 | **Mechanical drawing and design.** Onshape for 3D design.  | 3D print |
 | 9 | **Biax 1** |  |
 
 
