@@ -52,9 +52,9 @@ To learn from the lectures and activities you must be present. Attendance will c
 
 ## Grading  
 
-Exercies: 50%
-Final Project: 40%
-Attendance: 10%
+Exercises: **50%**  
+Final Project: **40%**  
+Attendance: **10%**
 
 
 ## Canvas Website  
